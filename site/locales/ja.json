@@ -19,6 +19,7 @@
   "hero": {
     "title": "Brew Finder",
     "subtitle": "必要なパッケージをもっと簡単に見つける",
+    "demoAppName": "サンプルアプリ",
     "demoLabel": "Brew Finder パッケージポップアップのプレビュー",
     "demoNote": "このソフトウェアは Homebrew でインストールできます:"
   },

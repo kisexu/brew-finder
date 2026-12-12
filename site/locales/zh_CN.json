@@ -19,6 +19,7 @@
   "hero": {
     "title": "Brew Finder",
     "subtitle": "更轻松地发现你需要的软件包",
+    "demoAppName": "示例应用",
     "demoLabel": "Brew Finder 包提示预览",
     "demoNote": "这个软件可以通过 Homebrew 安装："
   },

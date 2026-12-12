@@ -19,6 +19,7 @@
   "hero": {
     "title": "Brew Finder",
     "subtitle": "Discover the packages you need more easily",
+    "demoAppName": "Example App",
     "demoLabel": "Brew Finder package popup preview",
     "demoNote": "This software can be installed with Homebrew:"
   },

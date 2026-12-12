@@ -78,18 +78,29 @@ function commandBlock(name, command) {
 
 function renderPopupDemo(data) {
   return `
-    <section class="demo-panel hero-demo" aria-label="${escapeHtml(data.hero.demoLabel)}">
-      <header class="demo-header">
-        <div class="demo-title">
-          <img src="assets/icon-32.png" alt="" width="24" height="24">
-          <strong>Brew Finder</strong>
+    <section class="hero-demo" aria-label="${escapeHtml(data.hero.demoLabel)}">
+      <div class="browser-top hero-toolbar" dir="ltr">
+        <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+        <div class="address">example.com</div>
+        <img src="assets/icon-32.png" alt="Brew Finder" width="28" height="28">
+      </div>
+      <div class="hero-page">
+        <div class="hero-page-content" aria-hidden="true">
+          <strong>${escapeHtml(data.hero.demoAppName)}</strong><span></span><span></span>
         </div>
-        <button class="demo-icon-button" type="button" aria-label="Close demo">${svgIcon("close", "Close")}</button>
-      </header>
-      <p class="demo-note">${escapeHtml(data.hero.demoNote)}</p>
-      <div class="demo-list">
-        ${commandBlock("cursor", "brew install --cask cursor")}
-        ${commandBlock("cursor-cli", "brew install --cask cursor-cli")}
+        <div class="demo-panel">
+          <header class="demo-header">
+            <div class="demo-title">
+              <img src="assets/icon-32.png" alt="" width="24" height="24">
+              <strong>Brew Finder</strong>
+            </div>
+          </header>
+          <p class="demo-note">${escapeHtml(data.hero.demoNote)}</p>
+          <div class="demo-list">
+            ${commandBlock("example-app", "brew install --cask example-app")}
+            ${commandBlock("example-cli", "brew install example-cli")}
+          </div>
+        </div>
       </div>
     </section>`;
 }

@@ -19,6 +19,7 @@
   "hero": {
     "title": "Brew Finder",
     "subtitle": "اكتشف الحزم التي تحتاجها بسهولة أكبر",
+    "demoAppName": "تطبيق تجريبي",
     "demoLabel": "معاينة نافذة حزم Brew Finder",
     "demoNote": "يمكن تثبيت هذا البرنامج باستخدام Homebrew:"
   },

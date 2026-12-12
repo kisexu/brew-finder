@@ -327,6 +327,75 @@ button {
 .hero-demo {
   align-self: start;
   margin-top: 6px;
+  overflow: hidden;
+  border: 1px solid #ccd4df;
+  border-radius: 12px;
+  background: #faf9f6;
+  box-shadow: var(--soft-shadow);
+}
+
+.hero-demo .hero-toolbar {
+  min-height: 52px;
+  padding-inline: 16px;
+  background: #edf0f5;
+}
+
+.hero-toolbar .browser-dot {
+  background: #bdc6d2;
+}
+
+.hero-demo .hero-toolbar .address {
+  max-width: none;
+  height: 30px;
+}
+
+.hero-page {
+  position: relative;
+  padding: 12px 12px 18px;
+}
+
+.hero-page-content {
+  position: absolute;
+  inset: 24px;
+  direction: ltr;
+  color: #49504c;
+}
+
+.hero-page-content span {
+  display: block;
+  width: 38%;
+  height: 7px;
+  margin-top: 12px;
+  border-radius: 4px;
+  background: #e4e3df;
+}
+
+.hero-page .demo-panel {
+  position: relative;
+  width: min(365px, 84%);
+  margin-left: auto;
+  border-radius: 9px;
+  background: white;
+}
+
+.hero-demo .command-line code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+
+.hero-page::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 7px;
+  right: 25px;
+  width: 10px;
+  height: 10px;
+  transform: rotate(45deg);
+  border: solid #cfd6e2;
+  border-width: 1px 0 0 1px;
+  background: white;
 }
 
 .demo-header {
@@ -1145,6 +1214,22 @@ button {
     width: 100%;
     min-width: 0;
     min-height: 54px;
+  }
+
+  .hero-page .demo-panel {
+    width: 100%;
+  }
+
+  .hero-page {
+    padding-top: 42px;
+  }
+
+  .hero-page-content {
+    inset: 10px 16px;
+  }
+
+  .hero-page::before {
+    top: 37px;
   }
 
   .hero-demo .demo-header {

@@ -19,6 +19,7 @@
   "hero": {
     "title": "Brew Finder",
     "subtitle": "更輕鬆發現你需要的套件",
+    "demoAppName": "範例應用程式",
     "demoLabel": "Brew Finder 套件提示預覽",
     "demoNote": "這個軟體可以透過 Homebrew 安裝："
   },
