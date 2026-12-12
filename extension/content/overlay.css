@@ -1,5 +1,16 @@
 /* extension/content/overlay.css */
 
+/* Keep page rules from hiding or transforming the shadow host itself. */
+:host {
+  all: initial !important;
+  display: contents !important;
+}
+
+/* Shadow DOM blocks selectors, but inherited properties also need a reset. */
+#brew-finder-overlay {
+  all: initial;
+}
+
 #brew-finder-overlay,
 #brew-finder-overlay * {
   box-sizing: border-box;

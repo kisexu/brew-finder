@@ -2,6 +2,7 @@
 
 (async function () {
   const OVERLAY_ID = 'brew-finder-overlay';
+  const OVERLAY_HOST_ID = 'brew-finder-overlay-host';
 
   if (location.protocol === 'chrome:' || location.protocol === 'about:' || location.protocol === 'file:') {
     return;
@@ -95,8 +96,19 @@
   /**
    * Create and inject the overlay into the page.
    */
-  function showOverlay(matches) {
+  async function showOverlay(matches) {
+    const response = await fetch(chrome.runtime.getURL('content/overlay.css'));
+    if (!response.ok) throw new Error('Failed to load overlay stylesheet');
+
+    const stylesheet = new CSSStyleSheet();
+    stylesheet.replaceSync(await response.text());
+
     removeOverlay();
+
+    const host = document.createElement('div');
+    host.id = OVERLAY_HOST_ID;
+    const shadow = host.attachShadow({ mode: 'open' });
+    shadow.adoptedStyleSheets = [stylesheet];
 
     const overlay = document.createElement('section');
     overlay.id = OVERLAY_ID;
@@ -132,7 +144,9 @@
       </div>
     `;
 
-    document.body.append(overlay);
+    shadow.append(overlay);
+    // Stay outside body transforms and clipping as well as its inherited styles.
+    document.documentElement.append(host);
 
     overlay.querySelector('.bf-close').addEventListener('click', () => {
       handleCloseClick(overlay);
@@ -192,7 +206,7 @@
   }
 
   function removeOverlay() {
-    document.getElementById(OVERLAY_ID)?.remove();
+    document.getElementById(OVERLAY_HOST_ID)?.remove();
   }
 
   function escapeHtml(str) {
@@ -207,7 +221,9 @@
 
     chrome.storage.local.get(['overlayEnabled'], (settings) => {
       if (settings.overlayEnabled === false) return;
-      showOverlay(response.matches);
+      showOverlay(response.matches).catch((error) => {
+        console.warn('Brew Finder: failed to show overlay', error);
+      });
     });
   });
 })();

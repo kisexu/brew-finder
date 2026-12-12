@@ -12,6 +12,7 @@
     "build": "npm run build:maps && npm run build:extension",
     "test": "vitest run",
     "test:watch": "vitest",
+    "test:browser": "vitest run --config vitest.browser.config.js",
     "cws:build": "node scripts/cws-release.js build",
     "cws:dry-run": "node scripts/cws-release.js dry-run",
     "cws:status": "node scripts/cws-release.js status",
@@ -21,6 +22,7 @@
   },
   "devDependencies": {
     "google-auth-library": "^11.3.4",
+    "playwright": "^1.65.1",
     "vitest": "^3.1.0"
   }
 }

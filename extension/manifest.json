@@ -14,13 +14,12 @@
     {
       "matches": ["http://*/*", "https://*/*"],
       "js": ["utils/i18n.js", "utils/command.js", "content/overlay.js"],
-      "css": ["content/overlay.css"],
       "run_at": "document_idle"
     }
   ],
   "web_accessible_resources": [
     {
-      "resources": ["_locales/*/messages.json", "icons/icon-128.png"],
+      "resources": ["_locales/*/messages.json", "icons/icon-128.png", "content/overlay.css"],
       "matches": ["http://*/*", "https://*/*"]
     }
   ],
