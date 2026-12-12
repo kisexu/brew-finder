@@ -31,8 +31,7 @@
     "viewAll": "查看全部 (2)"
   },
   "toast": {
-    "copySuccess": "安裝指令已複製",
-    "copyFailure": "複製失敗"
+    "demoNotice": "這只是示範。請安裝 Brew Finder 瀏覽器擴充功能後體驗。"
   },
   "featuresLabel": "Brew Finder 功能",
   "features": [

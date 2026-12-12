@@ -31,8 +31,7 @@
     "viewAll": "View all (2)"
   },
   "toast": {
-    "copySuccess": "Install command copied",
-    "copyFailure": "Copy failed"
+    "demoNotice": "This is a demo. Install the Brew Finder browser extension to try it."
   },
   "featuresLabel": "Brew Finder features",
   "features": [

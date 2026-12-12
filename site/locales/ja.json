@@ -31,8 +31,7 @@
     "viewAll": "すべて表示 (2)"
   },
   "toast": {
-    "copySuccess": "インストールコマンドをコピーしました",
-    "copyFailure": "コピーに失敗しました"
+    "demoNotice": "これはデモです。Brew Finder ブラウザ拡張機能をインストールしてお試しください。"
   },
   "featuresLabel": "Brew Finder の機能",
   "features": [

@@ -69,7 +69,7 @@ function commandBlock(name, command) {
       <h3>${escapeHtml(name)}</h3>
       <div class="command-line">
         <code>${escapeHtml(command)}</code>
-        <button class="copy-button" type="button" data-copy="${escapeHtml(command)}" aria-label="Copy ${escapeHtml(name)} install command">
+        <button class="copy-button" type="button" data-demo-copy aria-label="Copy ${escapeHtml(name)} install command">
           ${svgIcon("copy", "Copy")}
         </button>
       </div>
@@ -140,8 +140,8 @@ function renderPackageInfoDemo(data) {
       <div class="ghost-sidebar"><span></span><span></span><span></span><span></span><span></span></div>
       <div class="mini-popup">
         <header><img src="assets/icon-32.png" alt="" width="20" height="20"><strong>Brew Finder</strong><span>${svgIcon("close", "Close")}</span></header>
-        <div class="mini-package"><strong>node</strong><div><code>brew install node</code><button type="button">${svgIcon("copy", "Copy")}</button></div></div>
-        <div class="mini-package"><strong>wget</strong><div><code>brew install wget</code><button type="button">${svgIcon("copy", "Copy")}</button></div></div>
+        <div class="mini-package"><strong>node</strong><div><code>brew install node</code><button type="button" data-demo-copy>${svgIcon("copy", "Copy")}</button></div></div>
+        <div class="mini-package"><strong>wget</strong><div><code>brew install wget</code><button type="button" data-demo-copy>${svgIcon("copy", "Copy")}</button></div></div>
         <a href="#features">${escapeHtml(data.visuals.viewAll)}</a>
       </div>
     </div>`;
@@ -168,7 +168,7 @@ function renderGithubDemo(data) {
             <span>${escapeHtml(data.visuals.githubPackage)}</span>
             <strong>awesome-project</strong>
           </div>
-          <button type="button" aria-label="Copy awesome-project install command">${svgIcon("copy", "Copy")}</button>
+          <button type="button" data-demo-copy aria-label="Copy awesome-project install command">${svgIcon("copy", "Copy")}</button>
         </div>
       </div>
     </div>`;
@@ -301,7 +301,7 @@ function renderPage(locale, data, languages) {
       ${languageSwitcher}
     </footer>
 
-    <div class="toast" role="status" aria-live="polite" data-copy-success="${escapeHtml(data.toast.copySuccess)}" data-copy-failure="${escapeHtml(data.toast.copyFailure)}"></div>
+    <div class="toast" role="status" aria-live="polite" data-demo-notice="${escapeHtml(data.toast.demoNotice)}"></div>
     <script src="app.js"></script>
   </body>
 </html>`;

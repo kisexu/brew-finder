@@ -31,8 +31,7 @@
     "viewAll": "모두 보기 (2)"
   },
   "toast": {
-    "copySuccess": "설치 명령을 복사했습니다",
-    "copyFailure": "복사 실패"
+    "demoNotice": "데모 화면입니다. Brew Finder 브라우저 확장 프로그램을 설치하고 사용해 보세요."
   },
   "featuresLabel": "Brew Finder 기능",
   "features": [

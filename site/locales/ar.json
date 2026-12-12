@@ -31,8 +31,7 @@
     "viewAll": "عرض الكل (2)"
   },
   "toast": {
-    "copySuccess": "تم نسخ أمر التثبيت",
-    "copyFailure": "فشل النسخ"
+    "demoNotice": "هذا عرض توضيحي. ثبّت إضافة Brew Finder في متصفحك لتجربتها."
   },
   "featuresLabel": "ميزات Brew Finder",
   "features": [

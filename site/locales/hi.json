@@ -31,8 +31,7 @@
     "viewAll": "सभी देखें (2)"
   },
   "toast": {
-    "copySuccess": "Install command copy हो गया",
-    "copyFailure": "Copy failed"
+    "demoNotice": "यह एक डेमो है। इसे आज़माने के लिए Brew Finder ब्राउज़र एक्सटेंशन इंस्टॉल करें।"
   },
   "featuresLabel": "Brew Finder सुविधाएँ",
   "features": [

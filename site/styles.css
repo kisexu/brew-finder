@@ -504,8 +504,7 @@ button {
   background: #fff;
 }
 
-.copy-button:hover,
-.copy-button.is-copied {
+.copy-button:hover {
   border-color: var(--blue);
   color: var(--blue);
 }

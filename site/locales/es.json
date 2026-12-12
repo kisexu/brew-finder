@@ -31,8 +31,7 @@
     "viewAll": "Ver todo (2)"
   },
   "toast": {
-    "copySuccess": "Comando de instalación copiado",
-    "copyFailure": "No se pudo copiar"
+    "demoNotice": "Esta es una demostración. Instala la extensión de navegador Brew Finder para probarla."
   },
   "featuresLabel": "Funciones de Brew Finder",
   "features": [
